@@ -65,7 +65,7 @@ This repository builds the identical agent in all three: it takes a query, calls
 ### Requirements
 
 - **Python 3.13** — CrewAI does not install on 3.14.
-- **Oxylabs Web Scraper API credentials** — free trial at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/); used by all three agents via the Oxylabs MCP server.
+- **Oxylabs Web Scraper API credentials** — from [dashboard.oxylabs.io](https://dashboard.oxylabs.io/); used by all three agents via the Oxylabs MCP server.
 - **Anthropic API key** — from [console.anthropic.com](https://console.anthropic.com/); budget roughly $0.25 of usage per run.
 - **LangSmith account** *(optional)* — free tier at [smith.langchain.com](https://smith.langchain.com/), only needed for LangGraph's hosted tracing.
 
@@ -85,9 +85,11 @@ cp .env.example .env
 
 | Variable | Where to get it |
 | :-- | :-- |
-| `OXYLABS_USERNAME` · `OXYLABS_PASSWORD` (required) | [dashboard.oxylabs.io](https://dashboard.oxylabs.io/) — free trial |
+| `OXYLABS_USERNAME` · `OXYLABS_PASSWORD` (required) | [dashboard.oxylabs.io](https://dashboard.oxylabs.io/) |
 | `ANTHROPIC_API_KEY` (required) | [console.anthropic.com](https://console.anthropic.com/) |
 | `LANGSMITH_TRACING` · `LANGSMITH_API_KEY` | [smith.langchain.com](https://smith.langchain.com/) — free tier |
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 #### Step 3 — Run a framework
 
