@@ -65,7 +65,7 @@ This repository builds the identical agent in all three: it takes a query, calls
 ### Requirements
 
 - **Python 3.13** — CrewAI does not install on 3.14.
-- **Oxylabs Web Scraper API credentials** — from [dashboard.oxylabs.io](https://dashboard.oxylabs.io/); used by all three agents via the Oxylabs MCP server.
+- **Oxylabs Web Scraper API credentials** — from [dashboard.oxylabs.io](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=ai-agent-frameworks&groupid=877); used by all three agents via the Oxylabs MCP server.
 - **Anthropic API key** — from [console.anthropic.com](https://console.anthropic.com/); budget roughly $0.25 of usage per run.
 - **LangSmith account** *(optional)* — free tier at [smith.langchain.com](https://smith.langchain.com/), only needed for LangGraph's hosted tracing.
 
@@ -85,7 +85,7 @@ cp .env.example .env
 
 | Variable | Where to get it |
 | :-- | :-- |
-| `OXYLABS_USERNAME` · `OXYLABS_PASSWORD` (required) | [dashboard.oxylabs.io](https://dashboard.oxylabs.io/) |
+| `OXYLABS_USERNAME` · `OXYLABS_PASSWORD` (required) | [dashboard.oxylabs.io](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=ai-agent-frameworks&groupid=877) |
 | `ANTHROPIC_API_KEY` (required) | [console.anthropic.com](https://console.anthropic.com/) |
 | `LANGSMITH_TRACING` · `LANGSMITH_API_KEY` | [smith.langchain.com](https://smith.langchain.com/) — free tier |
 
@@ -234,4 +234,4 @@ If you're building agents or LLM-based integrations outside this exact three-fra
 
 ## Contact Us
 
-If you have questions or need support, reach out at <support@oxylabs.io>, or via live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at <support@oxylabs.io>, or via live chat in the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=ai-agent-frameworks&groupid=877). For enterprise inquiries, contact your dedicated account manager.
